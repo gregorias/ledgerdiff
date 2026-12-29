@@ -20,7 +20,6 @@ ledgerdiff = "ledgerdiff.cli:main"
 
 [dependency-groups]
 dev = [
-  "black>=25.11.0",
   "mypy>=1.19.1",
   "ruff>=0.15.15",
   "validate-pyproject>=0.25",
